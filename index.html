@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My Websites</title>
+<meta name="claude:search" content="A single page of very large, high-contrast buttons, each one opening a website. Yellow buttons with heavy black text on a black background, stacked full width for easy tapping. Like a simple bookmarks or favorites page made for low vision.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="My Websites">
+<style>
+  :root { --bg:#000; --fg:#ffd400; --ink:#000; --ring:#fff; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; background:var(--bg); }
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: max(18px, env(safe-area-inset-top)) max(18px, env(safe-area-inset-right)) max(24px, env(safe-area-inset-bottom)) max(18px, env(safe-area-inset-left));
+  }
+  h1 { color:#fff; font-size: clamp(2.2rem, 7vw, 3.6rem); text-align:center; margin: 8px 0 22px; letter-spacing: .02em; }
+  .grid { display:grid; gap: 22px; max-width: 1000px; margin: 0 auto; }
+  a.btn {
+    display:flex; align-items:center; justify-content:center; text-align:center;
+    min-height: 130px; padding: 18px 24px;
+    background: var(--fg); color: var(--ink);
+    font-size: clamp(2.6rem, 9vw, 5rem); font-weight: 900; line-height:1.1;
+    text-decoration:none; border-radius: 24px; border: 8px solid var(--ring);
+  }
+  a.btn:active, a.btn:focus { background:#fff; outline: 10px solid var(--fg); outline-offset: 4px; }
+  @media (min-width: 900px) { .grid { grid-template-columns: 1fr 1fr; } }
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<h1>My Websites</h1>
+<nav class="grid">
+  <a class="btn" href="https://outlook.com">Email</a>
+  <a class="btn" href="https://www.usaa.com">USAA</a>
+  <a class="btn" href="https://www.fidelity.com">Fidelity</a>
+  <a class="btn" href="https://www.wsj.com">Wall Street Journal</a>
+  <a class="btn" href="https://www.flickr.com">Flickr Photos</a>
+  <a class="btn" href="https://www.ancestry.com">Ancestry</a>
+  <a class="btn" href="https://leonhardt.rrpicturearchives.net/default.aspx">Picture Archive</a>
+  <a class="btn" href="https://www.google.com">Google Search</a>
+</nav>
+</body>
+</html>
